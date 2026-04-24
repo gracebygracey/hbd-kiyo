@@ -386,3 +386,13 @@ body::after {
     letter-spacing: 1px;
   }
 }
+
+@media only screen and (max-width: 500px) {
+  .letter-content .highlight {
+    font-size: 2.45em !important;
+  }
+
+  .letter-popup {
+    margin: 0px !important;
+  }
+}
